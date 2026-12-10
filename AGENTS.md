@@ -14,16 +14,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md or `previe
 
 ## Keep
 - Every `id`, `data-8b-section`, `data-8b-motion` and `data-8b-part` (`section:<id>` styles, `scene:<id>` animation).
-- The motion parts `motion-gate` (head: sets `data-8b-live` on `<html>` only with scroll-driven animation support and no reduced motion), `motion-kit` and `motion`, and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
-- Selectors the scripts use:
-  - `section-script:navigation`: `.nav__toggle` `.nav__overlay` `.nav__close`
-  - `section-script:contact`: `.contact__form` `.contact__done` `.contact__error`
-  - `scene-script:noise`: `.noise__stage` `.noise__head` `.noise__field`
-  - `scene-script:sources`: `.sources__cols`
-  - `scene-script:note`: `.note__panel` `.note__phone` `.note__part` `.note__block` `data-part`
-  - `scene-script:makers`: `.makers__stage` `.makers__track`
-  - `scene-script:field`: `.field__stage` `.field__grid` `data-field-zoom`
-  - `scene-script:pricing`: `.pricing__plan`
+- The parts `tokens`, `base`, `system`, `layers`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference)` and `@supports (animation-timeline: view())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
 - `style="--len:N"` = characters in that display line, spaces included: `No dashboards.` is 14, `No streaks.` is 11, `No charts at midnight.` is 22, `One sentence on Monday.` is 23.
 - The wordmark is six pieces of drawn SVG stroke paths (top bar, menu overlay, phone, two surface tiles, footer), not text in a font. Changing the name needs new paths in each of them and in the footer's six glyph paths, which the footer wave moves one by one.
 - The four manifesto lines and the contact address carry style="--len:N", their character count, which sets the font size so they fit the width. Update it when the text changes.
@@ -40,7 +31,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md or `previe
 - Start four free weeks buttons in the two plans (Studio, Collective): now #contact; owner's target: your checkout or sign-up page for each plan.
 - Email links in the questions and in the large address in the contact section: now a mailto link to the placeholder address hello@murmur.example; owner's target: your support address.
 - Phone link in the contact section: now a tel link to a placeholder number; owner's target: your phone number, or delete the line.
-- The form in `#contact` (fields `name`, `email`, `shop`, `message`) sends nothing; `section-script:contact` handles its submit in the page (read it before you connect a service). Formspree: `action="https://formspree.io/f/<id>"` and `fetch` POST `new FormData(form)` first. Netlify: `data-netlify="true"` and a hidden `form-name`. Or delete it and the script.
+- The form in `#contact` (fields `name`, `email`, `shop`, `message`) sends nothing. Formspree: `action="https://formspree.io/f/<id>"` and `fetch` POST `new FormData(form)` first. Netlify: `data-netlify="true"` and a hidden `form-name`. Or delete it.
 - The name murmur (any letter case); the favicon letter and colours in `<link rel="icon">`.
 - Photos (11, Unsplash: makers 5, field 5, faq 1): `src`, no `srcset`/`sizes`, `width`/`height` to the ratio, `alt`, CREDITS.md.
 - `<title>`, meta description, og tags.
