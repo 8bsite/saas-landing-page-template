@@ -1,0 +1,34 @@
+/* system: from the HTML version's <style data-8b-part="system"> block */
+@layer template.atoms {
+.m-text { font-family: var(--font-2); font-size: 17px; font-weight: 400; line-height: 1.55; letter-spacing: 0; text-transform: none; font-style: normal; }
+.m-text-2 { font-family: var(--font-1); font-size: clamp(38px, 5vw, 76px); font-weight: 800; line-height: 0.98; letter-spacing: -0.025em; text-transform: none; font-style: normal; text-wrap: balance; }
+.m-text-3 { font-family: var(--font-2); font-size: 13px; font-weight: 500; line-height: 1.45; letter-spacing: 0.01em; text-transform: none; font-style: normal; }
+.m-text-4 { font-family: var(--font-1); font-size: 26px; font-weight: 700; line-height: 1.12; letter-spacing: -0.01em; text-transform: none; font-style: normal; }
+.m-text-5 { font-family: var(--font-2); font-size: clamp(18px, 1.5vw, 21px); font-weight: 400; line-height: 1.45; letter-spacing: 0; text-transform: none; font-style: normal; }
+
+.m-btn { position: relative; isolation: isolate; overflow: hidden; display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 28px; border: 0; border-radius: var(--radius-1); background: var(--color-1); color: var(--color-2); font-family: var(--font-2); font-size: 16px; font-weight: 600; line-height: 1; letter-spacing: 0.005em; text-decoration: none; white-space: nowrap; cursor: pointer; transition: color .35s ease; }
+.m-btn::before { content: ""; position: absolute; inset: -2px 0 0; z-index: -1; border-radius: 50% 50% 0 0 / 70% 70% 0 0; background: var(--color-3); transform: translateY(102%); transition: transform .5s cubic-bezier(.2,.7,.2,1), border-radius .5s ease; }
+@media (hover: hover) {
+  .m-btn:hover::before { transform: translateY(0); border-radius: 0; }
+}
+.m-btn:focus-visible { outline: 3px solid var(--color-1); outline-offset: 3px; }
+.m-btn-2 { position: relative; isolation: isolate; overflow: hidden; display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 28px; border: 0; border-radius: var(--radius-1); background: var(--color-2); color: var(--color-1); font-family: var(--font-2); font-size: 16px; font-weight: 600; line-height: 1; letter-spacing: 0.005em; text-decoration: none; white-space: nowrap; cursor: pointer; transition: color .35s ease; }
+.m-btn-2::before { content: ""; position: absolute; inset: -2px 0 0; z-index: -1; border-radius: 50% 50% 0 0 / 70% 70% 0 0; background: var(--color-5); transform: translateY(102%); transition: transform .5s cubic-bezier(.2,.7,.2,1), border-radius .5s ease; }
+@media (hover: hover) {
+  .m-btn-2:hover { color: var(--color-3); }
+  .m-btn-2:hover::before { transform: translateY(0); border-radius: 0; }
+}
+.m-btn-2:focus-visible { outline: 3px solid var(--color-2); outline-offset: 3px; }
+
+.m-link { color: inherit; font-weight: 600; text-decoration: none; background-image: linear-gradient(currentColor, currentColor); background-repeat: no-repeat; background-position: 0 100%; background-size: 100% 2px; padding-bottom: 3px; transition: background-size .45s cubic-bezier(.6,0,.2,1), background-position 0s .45s; }
+@media (hover: hover) {
+  .m-link:hover { background-size: 0 2px; background-position: 100% 100%; }
+}
+.m-link:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; border-radius: 4px; }
+
+.m-chip { display: inline-flex; align-items: center; min-height: 38px; padding: 7px 16px; border: 1.5px solid var(--color-3); border-radius: var(--radius-1); background: var(--color-2); color: var(--color-3); font-family: var(--font-2); font-size: 15px; font-weight: 500; line-height: 1.2; letter-spacing: 0; text-transform: none; font-style: normal; white-space: nowrap; }
+.m-chip-2 { display: inline-flex; align-items: center; min-height: 38px; padding: 7px 16px; border: 1.5px solid var(--color-1); border-radius: var(--radius-1); background: var(--color-1); color: var(--color-2); font-family: var(--font-2); font-size: 15px; font-weight: 600; line-height: 1.2; letter-spacing: 0; text-transform: none; font-style: normal; white-space: nowrap; }
+
+.m-field { display: block; width: 100%; min-height: 52px; padding: 13px 18px; border: 1.5px solid var(--color-3); border-radius: 18px; background: var(--color-2); color: var(--color-3); font-family: var(--font-2); font-size: 16px; font-weight: 400; line-height: 1.4; letter-spacing: 0; text-transform: none; font-style: normal; }
+.m-field:focus-visible { outline: 3px solid var(--color-1); outline-offset: 2px; }
+}

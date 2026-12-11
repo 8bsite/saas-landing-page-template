@@ -1,0 +1,31 @@
+/* section:surfaces: from the HTML version's <style data-8b-part="section:surfaces"> block */
+@layer template.sections {
+#surfaces { position: relative; padding: 16svh var(--space-1) 14svh; background: var(--color-3); color: var(--color-2); }
+#surfaces .surfaces__head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 16px 48px; margin-bottom: 7svh; }
+#surfaces .surfaces__title { font-size: clamp(36px, 4.4vw, 66px); max-width: 12ch; }
+#surfaces .surfaces__lead { max-width: 30em; }
+#surfaces .surfaces__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+#surfaces .surfaces__tile { display: flex; flex-direction: column; justify-content: space-between; gap: 40px; min-height: 380px; padding: clamp(22px, 3vw, 40px); border-radius: var(--radius-2); }
+#surfaces .surfaces__tile--maroon { background: var(--color-1); color: var(--color-2); }
+#surfaces .surfaces__tile--butter { background: var(--color-2); color: var(--color-3); }
+#surfaces .surfaces__tile--gold { background: var(--color-5); color: var(--color-3); }
+#surfaces .surfaces__tile--rust { background: var(--color-4); color: var(--color-2); }
+#surfaces .surfaces__mock { margin-block: auto; align-self: center; width: min(100%, 420px); display: grid; gap: 8px; padding: 18px 20px; border-radius: 22px; }
+#surfaces .surfaces__tile--maroon .surfaces__mock { background: var(--color-2); color: var(--color-3); }
+#surfaces .surfaces__tile--butter .surfaces__mock { border: 1.5px solid var(--color-3); }
+#surfaces .surfaces__tile--gold .surfaces__mock { justify-self: end; width: min(100%, 360px); border-radius: 22px 22px 6px 22px; background: var(--color-3); color: var(--color-2); }
+#surfaces .surfaces__tile--rust .surfaces__mock { aspect-ratio: 3 / 2; align-content: space-between; border-radius: 6px; background: var(--color-2); color: var(--color-1); }
+#surfaces .surfaces__mock-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+#surfaces .surfaces__mock svg { width: 64px; height: auto; color: var(--color-1); }
+#surfaces .surfaces__line { font-family: var(--font-1); font-size: 21px; font-weight: 700; line-height: 1.15; letter-spacing: -0.01em; }
+#surfaces .surfaces__tile--rust .surfaces__line { font-size: 26px; }
+#surfaces .surfaces__label { display: flex; justify-content: space-between; gap: 16px; }
+@media (max-width: 760px) {
+  #surfaces { padding: 72px 16px; }
+  #surfaces .surfaces__title { font-size: 34px; }
+  #surfaces .surfaces__grid { grid-template-columns: 1fr; }
+  #surfaces .surfaces__tile { min-height: 300px; gap: 28px; }
+  #surfaces .surfaces__line { font-size: 18px; }
+  #surfaces .surfaces__tile--rust .surfaces__line { font-size: 20px; }
+}
+}

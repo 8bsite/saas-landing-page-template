@@ -1,0 +1,22 @@
+/* section:makers: from the HTML version's <style data-8b-part="section:makers"> block */
+@layer template.sections {
+#makers { position: relative; background: var(--color-3); color: var(--color-2); }
+#makers .makers__stage { padding: 16svh var(--space-1) 14svh; }
+#makers .makers__head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 16px 48px; margin-bottom: 7svh; }
+#makers .makers__title { font-size: clamp(36px, 4.4vw, 66px); max-width: 13ch; }
+#makers .makers__lead { max-width: 30em; }
+#makers .makers__track { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 24px; }
+#makers .makers__card { display: grid; align-content: start; gap: 16px; }
+#makers .makers__arch { aspect-ratio: 5 / 6.4; overflow: hidden; border-radius: 999px 999px 0 0; background: var(--color-4); }
+#makers .makers__arch img { width: 100%; height: 100%; object-fit: cover; }
+#makers .makers__text { display: grid; gap: 4px; }
+#makers .makers__quote { margin-top: 10px; padding-top: 12px; border-top: 1.5px solid currentColor; font-size: 16px; }
+@media (max-width: 760px) {
+  #makers .makers__stage { padding: 72px 20px 72px; }
+  #makers .makers__title { font-size: 34px; }
+  #makers .makers__track { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 14px; }
+  #makers .makers__quote { font-size: 14px; }
+  #makers .makers__card .m-text-4 { font-size: 20px; }
+  #makers .makers__card:last-child:nth-child(odd) { grid-column: 1 / -1; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+}
+}

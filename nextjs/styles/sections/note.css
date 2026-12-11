@@ -1,0 +1,36 @@
+/* section:note: from the HTML version's <style data-8b-part="section:note"> block */
+@layer template.sections {
+#note { position: relative; z-index: 2; overflow: clip; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); background: var(--color-2); color: var(--color-3); }
+#note .note__panel { position: relative; z-index: 1; background: var(--color-1); color: var(--color-2); }
+#note .note__phone { position: sticky; top: max(24px, calc(50svh - 320px)); width: 300px; height: min(640px, calc(100svh - 48px)); margin: 12svh auto; padding: 11px; border-radius: 48px; background: var(--color-6); color: var(--color-3); }
+#note .note__screen { display: flex; flex-direction: column; gap: 14px; height: 100%; padding: 14px 18px 20px; border-radius: 38px; background: var(--color-2); overflow: hidden; }
+#note .note__status { display: flex; align-items: center; justify-content: space-between; font-size: 13px; font-weight: 600; }
+#note .note__island { width: 86px; height: 24px; border-radius: var(--radius-1); background: var(--color-6); }
+#note .note__app { display: flex; align-items: center; justify-content: space-between; padding: 8px 0 4px; color: var(--color-1); }
+#note .note__app svg { width: 74px; height: auto; }
+#note .note__block { border-radius: 20px; padding: 14px 14px 16px; transition: outline-color .4s ease, background-color .4s ease; outline: 3px solid transparent; outline-offset: 3px; }
+#note .note__block--sentence { background: var(--color-1); color: var(--color-2); }
+#note .note__block--reasons { background: var(--color-2); border: 1.5px solid var(--color-3); }
+#note .note__big { font-family: var(--font-1); font-size: 25px; font-weight: 800; line-height: 1.05; letter-spacing: -0.015em; }
+#note .note__label { margin-bottom: 6px; font-size: 12px; font-weight: 600; }
+#note .note__block ul { display: grid; gap: 4px; font-size: 13px; line-height: 1.35; }
+#note .note__buttons { display: flex; gap: 6px; padding: 4px; }
+#note .note__buttons span { flex: 1; display: grid; place-items: center; min-height: 40px; border-radius: var(--radius-1); border: 1.5px solid var(--color-3); font-size: 13px; font-weight: 600; }
+#note .note__buttons span:first-child { background: var(--color-3); color: var(--color-2); }
+#note .note__history { margin-top: auto; font-size: 12px; }
+#note .note__copy { display: flex; flex-direction: column; gap: 22px; padding: 16svh var(--space-1) 12svh; }
+#note .note__title { font-size: clamp(36px, 4.2vw, 62px); max-width: 12ch; }
+#note .note__parts { display: grid; margin-top: 6svh; border-top: 1.5px solid var(--color-3); }
+#note .note__part { display: grid; align-content: center; gap: 10px; min-height: 34svh; padding: 4svh 0; border-bottom: 1.5px solid var(--color-3); }
+#note .note__part p { max-width: 30em; }
+#note .note__fine { max-width: 34em; margin-top: auto; padding-top: 6svh; }
+@media (max-width: 760px) {
+  #note { grid-template-columns: 1fr; }
+  #note .note__panel { padding: 40px 0; }
+  #note .note__phone { position: relative; top: auto; width: 270px; height: 560px; margin: 0 auto; }
+  #note .note__big { font-size: 22px; }
+  #note .note__copy { padding: 56px 20px 64px; }
+  #note .note__title { font-size: 34px; }
+  #note .note__part { min-height: 0; padding: 22px 0; }
+}
+}

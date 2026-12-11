@@ -1,0 +1,9 @@
+/* motion: from the HTML version's <style data-8b-part="motion"> block */
+@layer template.scenes {
+[data-8b-live] [data-8b-motion~="wave"] .w { display: inline-block; --motion-wave-y: calc(105% + sin(var(--i) * 1.1rad) * 25%); animation-name: motion-wave; animation-duration: .95s; animation-delay: calc(var(--i) * .055s); animation-timing-function: cubic-bezier(0.25, 1, 0.5, 1); animation-fill-mode: both; animation-play-state: paused; }
+[data-8b-live] [data-8b-motion~="wave"].is-in .w { animation-play-state: running; }
+@keyframes motion-wave { 0% { translate: 0px var(--motion-wave-y); clip-path: inset(calc(var(--motion-wave-y) * -1) 0px var(--motion-wave-y)); } 99.998% { translate: 0px 0px; clip-path: inset(0px); } 100% { translate: 0px 0px; clip-path: none; } }
+[data-8b-live] [data-8b-motion~="arch"] { animation-name: motion-arch-clippath; animation-duration: 1.15s; animation-delay: 0s; animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1); animation-fill-mode: both; animation-play-state: paused; }
+[data-8b-live] [data-8b-motion~="arch"].is-in { animation-play-state: running; }
+@keyframes motion-arch-clippath { 0% { clip-path: inset(58% 42% 0% round 999px); } 99.998% { clip-path: inset(0%); } 100% { clip-path: none; } }
+}

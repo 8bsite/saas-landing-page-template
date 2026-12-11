@@ -1,0 +1,27 @@
+/* scene:makers: from the HTML version's <style data-8b-part="scene:makers"> block */
+@layer template.scenes {
+@media (prefers-reduced-motion: no-preference) {
+  [data-8b-live] #makers { height: calc(100svh + var(--makers-travel, 0px)); }
+  [data-8b-live] #makers .makers__stage { position: sticky; top: 0; height: 100svh; overflow: clip; display: flex; flex-direction: column; padding-top: 12svh; padding-bottom: 4svh; }
+  [data-8b-live] #makers .makers__head { margin-bottom: auto; }
+  [data-8b-live] #makers .makers__track { display: flex; gap: 3vw; width: max-content; padding-top: 7svh; }
+  [data-8b-live] #makers .makers__title { max-width: 20ch; font-size: clamp(34px, 3.8vw, 56px); }
+  [data-8b-live] #makers .makers__card { width: min(28vw, 380px); grid-template-columns: none; grid-column: auto; }
+  [data-8b-live] #makers .makers__arch { aspect-ratio: auto; height: 40svh; }
+}
+@media (prefers-reduced-motion: no-preference) and (max-width: 760px) {
+  [data-8b-live] #makers .makers__stage { padding-top: 88px; }
+  [data-8b-live] #makers .makers__head { gap: 10px; }
+  [data-8b-live] #makers .makers__lead { font-size: 15px; }
+  [data-8b-live] #makers .makers__track { gap: 5vw; padding-top: 5svh; }
+  [data-8b-live] #makers .makers__card { width: 70vw; }
+  [data-8b-live] #makers .makers__arch { height: 34svh; }
+}
+}
+@layer template.scenes {
+@property --makers-p { syntax: "<number>"; inherits: true; initial-value: 0; }
+[data-8b-live] #makers { view-timeline: --makers-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #makers .makers__track { animation-name: makers-run; animation-timeline: --makers-t1; animation-range: cover 100vh cover calc(100% - 100vh); animation-timing-function: linear; animation-fill-mode: both; translate: var(--8b-keep, calc(var(--makers-p) * var(--makers-move) * -1) 0px); transform: none; }
+[data-8b-live] #makers .makers__track > li { translate: var(--8b-keep, 0px calc(-9vh * sin(var(--makers-p) * pi) * (1 + cos(pi * clamp(-1, var(--makers-at) - var(--makers-p) * var(--makers-span), 1))) / 2)); transform: none; }
+@keyframes makers-run { 0% { --makers-p: 0; } 100% { --makers-p: 1; } }
+}

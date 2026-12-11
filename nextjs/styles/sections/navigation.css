@@ -1,0 +1,25 @@
+/* section:navigation: from the HTML version's <style data-8b-part="section:navigation"> block */
+@layer template.sections {
+#navigation { position: fixed; inset: 14px 14px auto; z-index: 50; display: flex; align-items: center; justify-content: space-between; gap: 12px; pointer-events: none; transition: transform .5s cubic-bezier(.2,.7,.2,1); }
+#navigation[data-hidden] { transform: translateY(calc(-100% - 20px)); }
+#navigation > * { pointer-events: auto; }
+#navigation .nav__brand { border: 2px solid var(--color-2); display: inline-flex; align-items: center; height: 52px; padding: 0 22px; border-radius: var(--radius-1); background: var(--color-1); color: var(--color-2); }
+#navigation .nav__mark { width: 104px; height: auto; }
+#navigation .nav__menu { border: 2px solid var(--color-1); display: flex; align-items: center; gap: 28px; height: 52px; padding: 0 6px 0 28px; border-radius: var(--radius-1); background: var(--color-2); color: var(--color-3); }
+#navigation .nav__links { display: flex; gap: 24px; font-size: 15px; }
+#navigation .nav__menu .m-btn { min-height: 42px; padding: 0 20px; font-size: 15px; }
+#navigation .nav__toggle { display: none; }
+#navigation .nav__overlay { position: fixed; inset: 0; z-index: 60; display: flex; flex-direction: column; justify-content: space-between; padding: 22px 24px 32px; background: var(--color-1); color: var(--color-2); overflow-y: auto; }
+#navigation .nav__overlay[hidden] { display: none; }
+#navigation .nav__overlay-top { display: flex; align-items: center; justify-content: space-between; }
+#navigation .nav__overlay-links { display: grid; gap: 6px; margin: 40px 0; }
+#navigation .nav__overlay-links a { background-size: 100% 4px; font-family: var(--font-1); font-size: 40px; font-weight: 800; line-height: 1.1; letter-spacing: -0.02em; text-decoration: none; }
+#navigation .nav__overlay-links a:focus-visible { outline: 3px solid var(--color-2); outline-offset: 4px; border-radius: 6px; }
+@media (max-width: 960px) {
+  #navigation .nav__menu { display: none; }
+  #navigation .nav__toggle { display: inline-flex; }
+  #navigation .nav__brand { height: 48px; padding: 0 18px; }
+  #navigation .nav__mark { width: 88px; }
+  #navigation .nav__toggle { min-height: 48px; border: 2px solid var(--color-1); }
+}
+}

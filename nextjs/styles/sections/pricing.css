@@ -1,0 +1,22 @@
+/* section:pricing: from the HTML version's <style data-8b-part="section:pricing"> block */
+@layer template.sections {
+#pricing { position: relative; overflow: clip; padding: 16svh var(--space-1) 14svh; background: var(--color-6); color: var(--color-2); }
+#pricing .pricing__head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 16px 48px; margin-bottom: 7svh; }
+#pricing .pricing__title { font-size: clamp(36px, 4.4vw, 66px); max-width: 13ch; }
+#pricing .pricing__lead { max-width: 30em; }
+#pricing .pricing__plans { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; }
+#pricing .pricing__plan { display: flex; flex-direction: column; gap: 22px; padding: clamp(28px, 4vw, 56px); }
+#pricing .pricing__plan--studio { background: var(--color-1); color: var(--color-2); }
+#pricing .pricing__plan--collective { background: var(--color-2); color: var(--color-3); }
+#pricing .pricing__price { display: flex; align-items: baseline; gap: 10px; }
+#pricing .pricing__amount { font-family: var(--font-1); font-size: clamp(64px, 7vw, 110px); font-weight: 800; line-height: 0.9; letter-spacing: -0.03em; }
+#pricing .pricing__list { display: grid; gap: 0; border-top: 1.5px solid currentColor; }
+#pricing .pricing__list li { padding: 12px 0; border-bottom: 1.5px solid currentColor; }
+#pricing .pricing__plan .m-btn, #pricing .pricing__plan .m-btn-2 { align-self: start; }
+#pricing .pricing__fine { margin-top: auto; padding-top: 8px; }
+@media (max-width: 760px) {
+  #pricing { padding: 72px 16px; }
+  #pricing .pricing__title { font-size: 34px; }
+  #pricing .pricing__plans { grid-template-columns: 1fr; }
+}
+}

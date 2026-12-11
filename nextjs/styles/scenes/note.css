@@ -1,0 +1,20 @@
+/* scene:note: from the HTML version's <style data-8b-part="scene:note"> block */
+@layer template.scenes {
+[data-8b-live] { --ease-power2-inout: linear(0, 0.0001, 0.0005, 0.0017, 0.004, 0.0078, 0.0135, 0.0214, 0.032, 0.0456, 0.0625, 0.0832, 0.108, 0.1373, 0.1715, 0.2109, 0.256, 0.3071, 0.3645, 0.4287, 0.5, 0.5713, 0.6355, 0.6929, 0.744, 0.7891, 0.8285, 0.8627, 0.892, 0.9168, 0.9375, 0.9544, 0.968, 0.9786, 0.9865, 0.9922, 0.996, 0.9983, 0.9995, 0.9999, 1); }
+[data-8b-live] #note .note__block[data-on] { outline-color: var(--color-5); }
+[data-8b-live] #note .note__part[data-on] h3 { color: var(--color-1); }
+[data-8b-live] #note { view-timeline: --note-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #note .note__panel, [data-8b-live] #note .note__phone { animation-timeline: --note-t1; animation-range: cover 0% cover 75vh; animation-timing-function: var(--ease-power2-inout); animation-fill-mode: both; transform: none; }
+@keyframes note-panel-sweep { 0% { translate: 120% 0px; clip-path: inset(0px 60% 0px 0px); } 99.998% { translate: 0px 0px; clip-path: inset(0px); } 100% { translate: 0px 0px; clip-path: none; } }
+@keyframes note-panel-grow { 0% { clip-path: inset(0px 0px 88%); } 99.998% { clip-path: inset(0px); } 100% { clip-path: none; } }
+@keyframes note-phone-ride { 0% { translate: var(--note-phone-x) 0px; scale: var(--note-phone-scale); } 100% { translate: 0px 0px; scale: 1; } }
+@keyframes note-phone-drop { 0% { translate: 0px var(--note-phone-lift); scale: 0.8; } 100% { translate: 0px 0px; scale: 1; } }
+@media (min-width: 761px) {
+  [data-8b-live] #note .note__panel { animation-name: note-panel-sweep; }
+  [data-8b-live] #note .note__phone { animation-name: note-phone-ride; }
+}
+@media (max-width: 760px) {
+  [data-8b-live] #note .note__panel { animation-name: note-panel-grow; }
+  [data-8b-live] #note .note__phone { animation-name: note-phone-drop; }
+}
+}

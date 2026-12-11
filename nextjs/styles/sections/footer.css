@@ -1,0 +1,20 @@
+/* section:footer: from the HTML version's <style data-8b-part="section:footer"> block */
+@layer template.sections {
+#footer { position: relative; overflow: clip; background: var(--color-3); color: var(--color-2); padding: 72px var(--space-1) 0; }
+#footer .footer__top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 28px; }
+#footer .footer__links { display: flex; flex-wrap: wrap; gap: 10px 26px; }
+#footer .footer__mark { width: 104%; margin: 40px -2% 0; height: auto; aspect-ratio: 728 / 126; overflow: hidden; color: var(--color-2); }
+#footer .footer__mark svg { width: 100%; height: auto; overflow: visible; }
+#footer .footer__lead { font-family: var(--font-1); font-size: clamp(26px, 2.6vw, 38px); font-weight: 700; line-height: 1.1; max-width: 16ch; }
+#footer .footer__cols { display: flex; flex-wrap: wrap; gap: 28px 64px; }
+#footer .footer__cols ul { display: grid; gap: 8px; }
+#footer .footer__base { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 28px; margin-top: 56px; padding-top: 18px; border-top: 1.5px solid currentColor; }
+@media (prefers-reduced-motion: no-preference) {
+  #footer .footer__glyph { animation: footer-wave 1.8s ease-in-out infinite alternate; animation-delay: calc(var(--footer-i) * -0.4s); }
+  #footer[data-paused] .footer__glyph { animation-play-state: paused; }
+}
+@keyframes footer-wave { from { transform: translateY(-9px); } to { transform: translateY(9px); } }
+@media (max-width: 760px) {
+  #footer { padding: 56px 20px 0; }
+}
+}

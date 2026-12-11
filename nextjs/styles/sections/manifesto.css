@@ -1,0 +1,16 @@
+/* section:manifesto: from the HTML version's <style data-8b-part="section:manifesto"> block */
+@layer template.sections {
+#manifesto { position: relative; overflow: clip; padding: 18svh var(--space-1) 16svh; background: var(--color-1); color: var(--color-2); }
+#manifesto .manifesto__lines { display: grid; gap: 0.06em; font-size: 16px; }
+#manifesto .manifesto__line { position: relative; display: block; width: fit-content; font-size: min(15vw, calc((100vw - 2 * var(--space-1)) / (var(--len) * 0.5))); line-height: 1.02; }
+#manifesto .manifesto__line--no { color: var(--color-5); }
+#manifesto .manifesto__line:nth-child(even) { justify-self: end; }
+#manifesto .manifesto__strike { position: absolute; left: -0.05em; right: -0.05em; top: 50%; height: 0.11em; margin-top: -0.04em; border-radius: var(--radius-1); background: var(--color-2); }
+#manifesto .manifesto__after { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px 5vw; margin-top: 10svh; padding-top: 28px; border-top: 1.5px solid currentColor; }
+#manifesto .manifesto__after p:last-child { align-self: end; }
+@media (max-width: 760px) {
+  #manifesto { padding: 80px 20px 72px; }
+  #manifesto .manifesto__line { font-size: min(15vw, calc((100vw - 40px) / (var(--len) * 0.5))); }
+  #manifesto .manifesto__after { grid-template-columns: 1fr; margin-top: 48px; }
+}
+}

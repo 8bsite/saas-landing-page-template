@@ -1,0 +1,10 @@
+/* scene:contact: from the HTML version's <style data-8b-part="scene:contact"> block */
+@layer template.scenes {
+[data-8b-live] { --ease-power3-out: linear(0, 0.0963, 0.1855, 0.2679, 0.3439, 0.4138, 0.478, 0.5367, 0.5904, 0.6392, 0.6836, 0.7237, 0.7599, 0.7924, 0.8215, 0.8474, 0.8704, 0.8907, 0.9085, 0.924, 0.9375, 0.9491, 0.959, 0.9674, 0.9744, 0.9802, 0.985, 0.9888, 0.9919, 0.9943, 0.9961, 0.9974, 0.9984, 0.9991, 0.9995, 0.9998, 0.9999, 1, 1, 1, 1); }
+[data-8b-live] #contact .contact__email { view-timeline: --contact-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #contact .contact__email > span:nth-of-type(-n+2) { animation-timeline: --contact-t1; animation-range: cover 0% cover 60vh; animation-timing-function: var(--ease-power3-out); animation-fill-mode: both; transform: none; }
+[data-8b-live] #contact .contact__email > span:nth-of-type(1) { animation-name: contact-span-contact-half-translate; }
+[data-8b-live] #contact .contact__email > span:nth-of-type(2) { animation-name: contact-span-contact-half-translate-2; }
+@keyframes contact-span-contact-half-translate { 0% { translate: -90% 0px; } 100% { translate: 0px 0px; } }
+@keyframes contact-span-contact-half-translate-2 { 0% { translate: 60% 0px; } 100% { translate: 0px 0px; } }
+}

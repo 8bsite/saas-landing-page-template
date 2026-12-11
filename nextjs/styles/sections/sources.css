@@ -1,0 +1,30 @@
+/* section:sources: from the HTML version's <style data-8b-part="section:sources"> block */
+@layer template.sections {
+#sources { position: relative; z-index: 2; background: var(--color-6); color: var(--color-2); }
+#sources .sources__stage { min-height: 100svh; display: grid; grid-template-rows: auto 1fr; }
+#sources .sources__head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 16px 48px; padding: 14svh var(--space-1) 4svh; }
+#sources .sources__title { font-size: clamp(36px, 4.4vw, 66px); max-width: 12ch; }
+#sources .sources__lead { max-width: 30em; }
+#sources .sources__cols { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); min-height: 62svh; }
+#sources .sources__col { position: relative; display: grid; }
+#sources .sources__col[data-sources-key] { z-index: 1; }
+#sources .sources__body { display: flex; flex-direction: column; justify-content: space-between; gap: 24px; padding: 26px 24px 24px; }
+#sources .sources__col:nth-child(1) .sources__body { background: var(--color-5); color: var(--color-3); }
+#sources .sources__col:nth-child(2) .sources__body { background: var(--color-3); color: var(--color-2); }
+#sources .sources__col:nth-child(3) .sources__body { background: var(--color-4); color: var(--color-2); }
+#sources .sources__col:nth-child(4) .sources__body { background: var(--color-1); color: var(--color-2); }
+#sources .sources__col:nth-child(5) .sources__body { background: var(--color-2); color: var(--color-3); }
+#sources .sources__text { font-size: 16px; max-width: 22em; }
+#sources .sources__name { font-size: clamp(28px, 2.6vw, 40px); }
+#sources .sources__heard { margin-top: auto; padding-top: 12px; border-top: 1.5px solid currentColor; max-width: 20em; }
+@media (max-width: 760px) {
+  #sources .sources__head { padding: 12svh 20px 3svh; }
+  #sources .sources__title { font-size: 34px; }
+  #sources .sources__lead { font-size: 15px; }
+  #sources .sources__cols { grid-template-columns: 1fr; grid-template-rows: repeat(5, minmax(0, 1fr)); min-height: 64svh; }
+  #sources .sources__body { flex-direction: column-reverse; justify-content: flex-end; gap: 4px; padding: 14px 20px; }
+  #sources .sources__text { font-size: 14px; line-height: 1.4; }
+  #sources .sources__name { font-size: 24px; }
+  #sources .sources__heard { display: none; }
+}
+}

@@ -1,0 +1,24 @@
+/* section:field: from the HTML version's <style data-8b-part="section:field"> block */
+@layer template.sections {
+#field { position: relative; background: var(--color-2); color: var(--color-3); }
+#field .field__stage { display: grid; padding: 0 var(--space-1) 14svh; overflow: clip; }
+#field .field__head { display: flex; padding: 15svh var(--space-1) 5svh; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 14px 48px; }
+#field .field__title { font-size: clamp(36px, 4.4vw, 66px); }
+#field .field__lead { max-width: 30em; }
+#field .field__grid { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); width: 100%; margin-inline: auto; }
+#field .field__cell { position: relative; aspect-ratio: 1; overflow: hidden; }
+#field .field__cell img { width: 100%; height: 100%; object-fit: cover; }
+#field .field__note { display: flex; flex-direction: column; justify-content: space-between; padding: clamp(16px, 2vw, 28px); }
+#field .field__note--gold { background: var(--color-5); color: var(--color-3); }
+#field .field__note--maroon { background: var(--color-1); color: var(--color-2); }
+#field .field__note--rust { background: var(--color-4); color: var(--color-2); }
+#field .field__quote { font-size: clamp(20px, 2.1vw, 30px); }
+@media (max-width: 760px) {
+  #field .field__head { padding: 72px 16px 24px; }
+  #field .field__stage { padding: 0 16px 64px; }
+  #field .field__title { font-size: 34px; }
+  #field .field__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #field .field__quote { font-size: 16px; }
+  #field .field__note { padding: 12px; }
+}
+}

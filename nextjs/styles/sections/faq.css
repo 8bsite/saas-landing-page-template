@@ -1,0 +1,26 @@
+/* section:faq: from the HTML version's <style data-8b-part="section:faq"> block */
+@layer template.sections {
+#faq { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: 48px 6vw; padding: 16svh var(--space-1) 14svh; background: var(--color-2); color: var(--color-3); }
+#faq .faq__aside { display: grid; align-content: start; gap: 22px; }
+#faq .faq__title { font-size: clamp(36px, 4.4vw, 66px); max-width: 10ch; }
+#faq .faq__photo { width: min(100%, 300px); aspect-ratio: 5 / 6; margin-top: 3svh; overflow: hidden; border-radius: 999px 999px 0 0; background: var(--color-4); }
+#faq .faq__photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 25%; }
+#faq .faq__list { border-top: 1.5px solid var(--color-3); }
+#faq .faq__item { border-bottom: 1.5px solid var(--color-3); }
+#faq .faq__item summary { position: relative; isolation: isolate; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 6px; cursor: pointer; list-style: none; overflow: hidden; }
+#faq .faq__item summary::-webkit-details-marker { display: none; }
+#faq .faq__item summary::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: 50% 50% 0 0 / 60% 60% 0 0; background: var(--color-5); transform: translateY(102%); transition: transform .5s cubic-bezier(.2,.7,.2,1), border-radius .5s ease; }
+#faq .faq__item summary::after { content: ""; flex: none; width: 22px; height: 22px; border-radius: 50%; border: 6px solid var(--color-1); transition: border-width .3s ease; }
+#faq .faq__item[open] summary::after { border-width: 11px; }
+@media (hover: hover) {
+  #faq .faq__item summary:hover::before { transform: translateY(0); border-radius: 0; }
+}
+#faq .faq__item summary:focus-visible { outline: 3px solid var(--color-1); outline-offset: -3px; }
+#faq .faq__q { font-size: clamp(19px, 1.6vw, 23px); }
+#faq .faq__a { max-width: 36em; padding: 0 6px 24px; }
+@media (max-width: 760px) {
+  #faq { grid-template-columns: 1fr; padding: 72px 16px; }
+  #faq .faq__title { font-size: 34px; }
+  #faq .faq__photo { width: 200px; }
+}
+}

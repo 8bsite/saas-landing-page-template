@@ -1,0 +1,30 @@
+/* section:contact: from the HTML version's <style data-8b-part="section:contact"> block */
+@layer template.sections {
+#contact { position: relative; overflow: clip; padding: 16svh 0 0; background: var(--color-1); color: var(--color-2); }
+#contact .contact__head { display: grid; gap: 18px; padding: 0 var(--space-1); }
+#contact .contact__title { font-size: clamp(36px, 4.4vw, 66px); max-width: 14ch; }
+#contact .contact__email { display: block; width: fit-content; margin: 6svh 0 0; padding: 0 var(--space-1); font-family: var(--font-1); font-weight: 800; font-size: min(14vw, calc((100vw - 2 * var(--space-1)) / (var(--len) * 0.52))); line-height: 1; letter-spacing: -0.025em; text-decoration: none; white-space: nowrap; }
+#contact .contact__half { display: inline-block; }
+#contact .contact__email:focus-visible { outline: 3px solid var(--color-2); outline-offset: 6px; border-radius: 8px; }
+#contact .contact__split { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); margin-top: 8svh; }
+#contact .contact__info { display: grid; align-content: start; gap: 26px; padding: 6svh var(--space-1); }
+#contact .contact__info dl { display: grid; gap: 18px; }
+#contact .contact__info dd { font-size: 19px; }
+#contact .contact__form { display: grid; gap: 18px; padding: 6svh var(--space-1) 8svh; background: var(--color-2); color: var(--color-3); }
+#contact .contact__row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+#contact .contact__form label { display: grid; gap: 6px; }
+#contact .contact__form .m-btn { justify-self: start; }
+#contact .contact__message { min-height: 140px; resize: vertical; }
+#contact .contact__done { padding: 18px 20px; border-radius: 18px; background: var(--color-1); color: var(--color-2); }
+#contact .contact__done[hidden] { display: none; }
+@media (max-width: 760px) {
+  #contact { padding-top: 80px; }
+  #contact .contact__head { padding: 0 20px; }
+  #contact .contact__title { font-size: 34px; }
+  #contact .contact__email { padding: 0 20px; font-size: min(14vw, calc((100vw - 40px) / (var(--len) * 0.52))); }
+  #contact .contact__split { grid-template-columns: 1fr; }
+  #contact .contact__info { padding: 40px 20px; }
+  #contact .contact__form { padding: 40px 20px 56px; }
+  #contact .contact__row { grid-template-columns: 1fr; }
+}
+}
