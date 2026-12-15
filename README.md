@@ -10,7 +10,7 @@ SaaS landing page template: one free HTML file for an app that sends small shops
 
 <p align="center"><a href="https://8bsite.github.io/saas-landing-page-template/"><img src="previews/scroll.gif" alt="Saas website template: scrolling through the first sections" width="40%"></a><br><sub>Scroll animation</sub></p>
 
-## Use it with Claude Code, Cursor or Codex
+## Use it with Claude Code, Codex, GitHub Copilot or Cursor (Grok Build)
 
 Download the four files into your project folder (`curl.exe` in Windows PowerShell):
 
@@ -66,7 +66,7 @@ Not yet. Start free and Start listening jump to the pricing section, and the pla
 Not this exact file, but you can describe your product to [8B's AI website builder](https://8b.com/) and its engine designs a new site, with its own design. Designing and restyling are free. Publishing with hosting, full HTML export and AI edits in chat are on Pro at $9 a month billed yearly, and it also runs inside Claude and ChatGPT.
 
 **What happens on a phone, with reduced motion or without scripts?**  
-On a phone the five source columns stack and their Heard this week lines are hidden. Without CSS scroll-driven animations, Firefox today, or with reduced motion, nothing is pinned and every section shows its finished layout; in Firefox the first-screen load-in and the footer wave still play. Without JavaScript the Menu cannot open.
+On a phone the five source columns stack and their Heard this week lines are hidden. Where the browser is too old to run them, or reduced motion is on, nothing is pinned and every section shows its finished layout; in an older browser the first-screen load-in and the footer wave still play. Without JavaScript the Menu cannot open.
 
 ## Is it the right base?
 
@@ -88,9 +88,9 @@ cd my-site && npm install && npm run dev
 
 ## Tech
 
-No JavaScript libraries: CSS scroll-driven animations and a small inline motion script with its own smooth wheel scrolling, 107 KB, no build step. Chrome and Edge 108+, Safari 16+, Firefox 121+ (it uses container query units, :has(), cascade layers, small/dynamic viewport units). Without scroll-driven animations (Firefox today) the scroll motion and the smooth wheel are off and each section shows its finished layout (a load-in or a loop may still play); with "reduce motion" on, the page is complete and nothing moves on its own (hover effects stay).
+No JavaScript libraries: CSS scroll-driven animations and a small inline motion script with its own smooth wheel scrolling, 107 KB, no build step. Chrome and Edge 108+, Safari 16+, Firefox 121+ (it uses container query units, :has(), cascade layers, small/dynamic viewport units). The scroll motion plays in Chrome and Edge 138+, Safari 26.2+ and Firefox 159+; in older browsers the scroll motion and the smooth wheel are off and each section shows its finished layout (a load-in or a loop may still play); with "reduce motion" on, the page is complete and nothing moves on its own (hover effects stay).
 
-A GSAP build of the same page is [`index.gsap.html`](index.gsap.html): GSAP 3.13.0, ScrollTrigger, SplitText, Lenis 1.3.27 from jsDelivr, 107 KB; its scroll motion also plays in Firefox. Use one of the two files.
+A GSAP build of the same page is [`index.gsap.html`](index.gsap.html): GSAP 3.13.0, ScrollTrigger, SplitText, Lenis 1.3.27 from jsDelivr, 107 KB; its scroll motion also plays in older browsers. Use one of the two files.
 
 ## License
 

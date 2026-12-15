@@ -14,7 +14,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md, `previews
 
 ## Keep
 - Every `id`, `data-8b-section`, `data-8b-motion` and `data-8b-part` (`section:<id>` styles, `scene:<id>` animation).
-- The parts `tokens`, `base`, `system`, `layers`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference)` and `@supports (animation-timeline: view())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
+- The parts `tokens`, `base`, `system`, `layers`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference) and (scripting: enabled)` and `@supports (animation-timeline: view()) and (order: sibling-index())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
 - `style="--len:N"` = characters in that display line, spaces included: `No dashboards.` is 14, `No streaks.` is 11, `No charts at midnight.` is 22, `One sentence on Monday.` is 23.
 - The wordmark is six pieces of drawn SVG stroke paths (top bar, menu overlay, phone, two surface tiles, footer), not text in a font. Changing the name needs new paths in each of them and in the footer's six glyph paths, which the footer wave moves one by one.
 - The four manifesto lines and the contact address carry style="--len:N", their character count, which sets the font size so they fit the width. Update it when the text changes.
@@ -56,8 +56,8 @@ All demo text, never to be invented:
 - On phones the "Heard this week" lines in the five sources columns are hidden to fit the screen.
 - The contact form has no backend: it checks the name and email, shows the thank-you line and sends nothing until you connect a form service.
 - The first screen, the sources, the makers and the moodboard pin the page (300svh, 290svh, a long horizontal track and a zoom), which feels long on short laptop screens.
-- Without scroll-driven animation support (Firefox today) or with reduced motion on, nothing is pinned and the smooth wheel is off: every section shows its finished layout, the makers as a grid, the whole moodboard, and the phone's blocks are not lit as you read the three parts. In Firefox the first-screen load-in and the footer wave still play; with reduced motion they stop.
+- Without scroll-driven animation support (older browsers) or with reduced motion on, nothing is pinned and the smooth wheel is off: every section shows its finished layout, the makers as a grid, the whole moodboard, and the phone's blocks are not lit as you read the three parts. In older browsers the first-screen load-in and the footer wave still play; with reduced motion they stop.
 - Five Unsplash portraits and five moodboard photos load from Unsplash's servers, and the maker names on them are invented.
 
 ## Check
-375 and 1440 px, reduced motion on, a browser without scroll-driven animations (Firefox: the finished static layout), console clean; `data-8b-placeholder` and murmur left only in class names.
+375 and 1440 px, reduced motion on, a browser older than Chrome 138, Safari 26.2 or Firefox 159 (the finished static layout), console clean; `data-8b-placeholder` and murmur left only in class names.
