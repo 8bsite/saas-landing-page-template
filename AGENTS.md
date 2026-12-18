@@ -22,7 +22,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md, `previews
 - The phone mockup, tiles, chips and arches are HTML and CSS, not images: recolour them through the colour variables in :root.
 - Colours and fonts are variables in `:root` (`data-8b-part="tokens"`): `--color-1` #6e1c1a (maroon: page ground, buttons, the note panel behind the phone, manifesto and contact backgrounds, the first-screen note card), `--color-2` #fee7a6 (butter: first screen, moodboard and FAQ backgrounds, text on dark slabs, the signal chips, form fields), `--color-3` #3d2217 (dark brown: body text, the Stock column, makers, surfaces and footer backgrounds, the hover fill of maroon buttons, borders), `--color-4` #8c4f25 (rust: the Visits column, one moodboard note, the printed-card tile), `--color-5` #bb9657 (gold: the Sales column, one moodboard note, the text-message tile, the hover fill of butter buttons and FAQ rows, the active outline on the phone), `--color-6` #171616 (near-black: sources and pricing backgrounds, the phone body); body text needs 4.5:1 contrast.
 - With reduced motion the page must read in full.
-- Keep the header comment and `<meta name="generator">`. Keep the "Design: 8B" footer link unless the site owner asks to remove it.
+- Keep the header comment (its copyright notice is the one condition of the MIT license) and `<meta name="generator">`. Keep the "Design: 8B" footer link unless the site owner asks to remove it.
 
 ## Replace
 - `data-8b-placeholder` (og-image, favicon, email, phone, form): real value in, attribute out; no value, remove the row (no image: drop `og:image`, set `twitter:card` to `summary`).
